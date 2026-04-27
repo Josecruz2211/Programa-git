@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soleco - Productos</title>
+    <link rel="stylesheet" href="styles/productos.css">
+</head>
+<body>
+
+<div class="productos-container">
+
+    <div class="productos">
+        <img src="imagenes/logo.png" class="logo-small">
+        <h2>Nuevo Pedido</h2>
+
+        <input type="text" id="buscador" placeholder="Buscar producto..." class="buscador" onkeyup="buscarProducto()">
+    </div>
+
+    <div class="producto">
+        <img src="imagenes/p1.png" alt="jabon">
+        <div class="info">
+            <p>Detergente Líquido</p>
+            <span>$75.900</span>
+        </div>
+        <button onclick="agregarProducto('jabon', 75900)">Agregar</button>
+    </div>
+
+    <div class="producto">
+        <img src="imagenes/p2.png" alt="ambientador">
+        <div class="info">
+            <p>Ambientador para piso</p>
+            <span>$21.900</span>
+        </div>
+        <button onclick="agregarProducto('ambientador', 21900)">Agregar</button>
+    </div>
+
+    <div class="producto">
+        <img src="imagenes/p3.png" alt="suavizante">
+        <div class="info">
+            <p>Suavizante</p>
+            <span>$10.300</span>
+        </div>
+        <button onclick="agregarProducto('suavizante', 10300)">Agregar</button>
+    </div>
+
+        <div class="producto">
+        <img src="imagenes/p4.png" alt="jabonpolvo">
+        <div class="info">
+            <p>Jabon en polvo Dersa</p>
+            <span>$42.300</span>
+        </div>
+        <button onclick="agregarProducto('jabonpolvo', 42300)">Agregar</button>
+
+        </div>
+
+    <button class="btn-pedido" onclick="mostrarCarrito()">Ver pedido</button>
+
+
+    <div id="carrito" style="display: none;">
+
+        <h2>pedido</h2>
+        <ul id="listaPedido"></ul>
+        <h3>total: $<span id="total">0</span></h3>
+
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
