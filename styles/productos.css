@@ -1,0 +1,70 @@
+.productos-container {
+    width: 340px;
+    margin: 20px auto;
+}
+
+.productos-header {
+    background-color: #2d4a9d;
+    color: white;
+    padding: 20px;
+    border-radius: 20px 20px 0 0;
+    text-align: center;
+}
+
+.buscador {
+    margin-top: 10px;
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.producto {
+    display: flex;
+    align-items: center;
+    background: white;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.producto img {
+    width: 60px;
+    border-radius: 10px;
+}
+
+.info {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.info p {
+    margin: 0;
+}
+
+.info span {
+    color: green;
+    font-weight: bold;
+}
+
+.producto button {
+    background-color: #2d4a9d;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.btn-pedido {
+    width: 90%;
+    margin: 20px;
+    padding: 12px;
+    background-color: #00a651;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+.logo-small {
+    width: 100px;
+    margin-bottom: 10px;
+}
